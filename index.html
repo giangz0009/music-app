@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="music-app">
+      <div class="current-song">
+        <div class="current-song__heading">
+          <h2>Now Playing</h2>
+          <p>Artist Name</p>
+        </div>
+        <div class="current-song__details">
+          <img
+            src="access/images/img1.jpg"
+            alt="Album Cover"
+            class="current-song__cover"
+          />
+          <div class="current-song__controls">
+            <p class="current-song__time">
+              <span class="current-song__time--current">00:00</span> /
+              <span class="current-song__time--duration">00:00</span>
+            </p>
+            <audio
+              class="current-song__audio"
+              src="access/audios/song1.mp3"
+            ></audio>
+            <input
+              type="range"
+              name="current-song__input"
+              class="current-song__input"
+              id="current-song__input"
+              min="0"
+              max="100"
+              value="0"
+              step="1"
+            />
+            <div class="current-song__buttons">
+              <button class="current-song__button current-song__button--repeat">
+                Repeat
+              </button>
+              <button class="current-song__button current-song__button--prev">
+                Prev
+              </button>
+              <button class="current-song__button current-song__button--play">
+                Play
+              </button>
+              <button class="current-song__button current-song__button--pause">
+                Pause
+              </button>
+              <button class="current-song__button current-song__button--next">
+                Next
+              </button>
+              <button class="current-song__button current-song__button--random">
+                Random
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="playlist">
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+        <div class="playlist__item">
+          <img
+            src="access/images/img1.jpg"
+            alt="Song 1 Cover"
+            class="playlist__item-cover"
+          />
+          <div class="playlist__item-info">
+            <h3 class="playlist__item-title">Song Title 1</h3>
+            <p class="playlist__item-artist">Artist 1</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="main.js"></script>
+</html>
