@@ -48,6 +48,16 @@ body {
   margin: 15px 0;
 }
 
+.current-song__buttons:not(.current-song__buttons--playing)
+  > .current-song__button--pause {
+  display: none;
+}
+
+.current-song__buttons.current-song__buttons--playing
+  > .current-song__button--play {
+  display: none;
+}
+
 /* Playlist */
 .playlist {
   padding: 15px 20px;
